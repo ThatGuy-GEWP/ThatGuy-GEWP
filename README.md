@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hi I'm Tim!
+I'm Mainly a C# Developer nowadays
 
+My current main project is my game engine [SFML-GE](https://github.com/ThatGuy-GEWP/SFML-GE)
+
+I only really upload finished projects or ones where im open to extra help on github, but mostly im working on local private repos
+
+The only reason i have a game engine in the first place is because i actively use it! 
+
+Most bug fixes and new features in the engine are there from my own use of it including the many quality of life patches (like Scene.CreateGameObjectWithComp() since i was sick of manually adding components!)
+
+If i ever fully finish a game il most likely drop it on here too as if you can build it you have every right to play it without paying!
 <!--
 **ThatGuy-GEWP/ThatGuy-GEWP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
